@@ -1,5 +1,13 @@
 window.MDP_ARTICLES = [
   {
+    "title": "2026–27 Middlesex League Indoor Track Preview",
+    "deck": "MDP previews the Middlesex League boys’ and girls’ indoor track season, preseason rankings and athletes to watch.",
+    "category": "Massachusetts Distance Project • Indoor Track 2026–27",
+    "href": "articles/MDP-2026-27-Middlesex-League-Indoor-Track-Preview.html",
+    "image": "https://massachusettsdistanceproject.com/assets/MDP-2026-27-Middlesex-League-Indoor-Track-Preview.png",
+    "alt": "2026–27 Middlesex League Indoor Track Preview"
+  },
+  {
     "title": "2026–27 Catholic Conference Indoor Track Preview",
     "deck": "MDP previews the Catholic Conference boys’ indoor track season, preseason rankings and athletes to watch.",
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
