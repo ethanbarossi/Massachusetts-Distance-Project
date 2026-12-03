@@ -1,5 +1,13 @@
 window.MDP_ARTICLES = [
   {
+    "title": "2026–27 Boys' Indoor Track Preseason Power Rankings",
+    "deck": "2026–27 Boys' Indoor Track Preseason Power Rankings",
+    "category": "XC",
+    "href": "articles/boys-indoor-track-preseason-power-rankings-2026-27.html",
+    "image": "assets/boys-indoor-track-preseason-power-rankings-2026-27.png",
+    "alt": "Harry Flint on the podium after winning the 1000-meter race at the 2026 Indoor Track Meet of Champions."
+  },
+  {
     "title": "2026–27 Middlesex League Indoor Track Preview",
     "deck": "MDP previews the Middlesex League boys’ and girls’ indoor track season, preseason rankings and athletes to watch.",
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
