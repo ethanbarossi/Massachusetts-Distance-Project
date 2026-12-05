@@ -234,7 +234,7 @@
 
     .quick-links .container {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(5, 1fr);
     }
 
     .quick-link {
@@ -1205,16 +1205,13 @@
 </style>
 <style>
 /* Homepage section colors and bracket feature */
-#articles, #calendar, #about { background: var(--white); color: var(--black); }
-#bracket-challenge, #photos, #contact { background: var(--black); color: var(--white); }
-#articles .section-heading p, #calendar .section-heading p { color: #555; }
-#articles .article-card h3 { color: var(--white); }
-#contact .contact-card { color: var(--black); }
-#articles .article-page-status { color: #555; }
-#calendar .calendar-day { background: var(--off-white); border-color: #d5d5d5; }
-#calendar .calendar-day.has-meets { border-color: var(--blue); }
-#calendar .calendar-date { color: #0b60b5; border-color: #d5d5d5; }
-#calendar .calendar-meet { color: var(--black); }
+#articles, #calendar, #about { background: var(--black); color: var(--white); }
+#bracket-challenge, #photos, #contact { background: var(--white); color: var(--black); }
+#photos .section-heading p, #contact .section-heading p { color: #555; }
+#bracket-challenge { scroll-margin-top: 95px; }
+#about .about-me-copy h2,
+#about .about-me-copy p,
+#about .about-final-line { color: var(--white); }
 
 .bracket-challenge-grid {
   display: grid;
@@ -1229,10 +1226,11 @@
   letter-spacing: -0.035em;
   margin-bottom: 18px;
 }
-.bracket-challenge-copy p { color: #cecece; line-height: 1.7; }
+.bracket-challenge-copy p { color: #333; line-height: 1.7; }
 .bracket-challenge-preview .text-link {
   display: inline-block;
   margin-top: 12px;
+  color: #0b60b5;
   font-size: 0.95rem;
 }
 .bracket-challenge-preview .text-link:hover,
@@ -1254,6 +1252,7 @@
 <nav aria-label="Main navigation">
 <a href="#home">Home</a>
 <a href="#articles">Articles</a>
+<a href="#bracket-challenge">Bracket</a>
 <a href="#calendar">Calendar</a>
 <a href="#photos">Photos</a>
 
@@ -1284,6 +1283,7 @@
           Latest Articles
         </a>
 
+<a class="quick-link" href="#bracket-challenge">Bracket</a>
 <a class="quick-link" href="#calendar">
           Race Calendar
         </a>
@@ -1296,7 +1296,7 @@
 </div>
 </section>
 <!-- LATEST ARTICLES -->
-<section class="section section-light" id="articles">
+<section class="section" id="articles">
 <div class="container">
 <div class="section-heading">
 <div>
@@ -1348,7 +1348,7 @@
 </div>
 </section>
 <!-- RACE PHOTOS -->
-<section class="section" id="photos">
+<section class="section section-light" id="photos">
 <div class="container">
 <div class="section-heading">
 <div>
@@ -1477,7 +1477,7 @@
 </div>
 </section>
 <!-- CONTACT -->
-<section class="section contact-section" id="contact">
+<section class="section section-light" id="contact">
 <div class="container">
 <div class="section-heading">
 <div>
