@@ -3,7 +3,7 @@ window.MDP_ARTICLES = [
     "title": "2026–27 Girls' Indoor Track Preseason Power Rankings",
     "deck": "2026–27 Girls' Indoor Track Preseason Power Rankings",
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
-    "href": "articles/girls-indoor-track-preseason-power-rankings-2026-27 (2).html",
+    "href": "articles/girls-indoor-track-preseason-power-rankings-2026-27.html",
     "image": "https://massachusettsdistanceproject.com/assets/girls-indoor-track-preseason-power-rankings-2026-27.png",
     "alt": "2026–27 Girls' Indoor Track Preseason Power Rankings"
   },
