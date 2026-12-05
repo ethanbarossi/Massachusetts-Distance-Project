@@ -1204,10 +1204,42 @@
     @media (prefers-reduced-motion: reduce) { .hero-collage-layer { animation:none; opacity:1; } }
 </style>
 <style>
-/* MDP black About section */
-#about.about-me-section{background:#08090b!important;color:#fff!important}
-#about.about-me-section h2,#about.about-me-section h3,#about.about-me-section p,#about.about-me-section .about-me-copy{color:#fff!important}
-#about.about-me-section .eyebrow{color:#079cfa!important}
+/* Homepage section colors and bracket feature */
+#articles, #calendar, #about { background: var(--white); color: var(--black); }
+#bracket-challenge, #photos, #contact { background: var(--black); color: var(--white); }
+#articles .section-heading p, #calendar .section-heading p { color: #555; }
+#articles .article-card h3 { color: var(--white); }
+#contact .contact-card { color: var(--black); }
+#articles .article-page-status { color: #555; }
+#calendar .calendar-day { background: var(--off-white); border-color: #d5d5d5; }
+#calendar .calendar-day.has-meets { border-color: var(--blue); }
+#calendar .calendar-date { color: #0b60b5; border-color: #d5d5d5; }
+#calendar .calendar-meet { color: var(--black); }
+
+.bracket-challenge-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+}
+.bracket-challenge-copy h2 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: -0.035em;
+  margin-bottom: 18px;
+}
+.bracket-challenge-copy p { color: #cecece; line-height: 1.7; }
+.bracket-challenge-preview .text-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.95rem;
+}
+.bracket-challenge-preview .text-link:hover,
+.bracket-challenge-preview .text-link:focus-visible { text-decoration: underline; }
+@media (max-width: 760px) {
+  .bracket-challenge-grid { grid-template-columns: 1fr; }
+}
 </style></head>
 <body>
 <header class="site-header">
@@ -1264,7 +1296,7 @@
 </div>
 </section>
 <!-- LATEST ARTICLES -->
-<section class="section" id="articles">
+<section class="section section-light" id="articles">
 <div class="container">
 <div class="section-heading">
 <div>
@@ -1282,6 +1314,19 @@
 </div>
 <div aria-live="polite" class="article-grid" id="articleGrid"></div>
 <nav aria-label="Article pages" class="article-pagination" id="articlePagination"></nav>
+</div>
+</section>
+<!-- MDP BRACKET CHALLENGE -->
+<section class="section bracket-challenge" id="bracket-challenge" aria-labelledby="bracket-challenge-heading">
+<div class="container bracket-challenge-grid">
+<div class="bracket-challenge-copy">
+<h2 id="bracket-challenge-heading">MDP Bracket Challenge</h2>
+<p>Who would win if 32 Massachusetts boys’ indoor track teams went head-to-head? Pick your winners through five rounds and crown a champion. We’ll score each matchup using the teams’ best marks from this season and reveal a new round each week. Every correct pick earns points, with more on the line in later rounds. Follow the leaderboard to see how your bracket stacks up.</p>
+</div>
+<div class="bracket-challenge-preview">
+<img alt="The 32-team MDP boys’ indoor track bracket" src="assets/mdp-bracket-challenge.png" loading="lazy"/>
+<a class="text-link" href="https://mdp-bracket-challenge.levellyre1.chatgpt.site">ENTER A BRACKET</a>
+</div>
 </div>
 </section>
 <!-- RACE CALENDAR -->
@@ -1303,7 +1348,7 @@
 </div>
 </section>
 <!-- RACE PHOTOS -->
-<section class="section section-light" id="photos">
+<section class="section" id="photos">
 <div class="container">
 <div class="section-heading">
 <div>
@@ -1432,7 +1477,7 @@
 </div>
 </section>
 <!-- CONTACT -->
-<section class="section section-light" id="contact">
+<section class="section contact-section" id="contact">
 <div class="container">
 <div class="section-heading">
 <div>
