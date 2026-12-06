@@ -1773,5 +1773,31 @@
  });
 })();
 </script>
+<script>
+(async function(){
+ const grid=document.querySelector('#calendar .calendar-grid');
+ if(!grid)return;
+ try {
+ const response=await fetch('assets/calendar-data.json',{cache:'no-store'});
+ if(!response.ok)throw Error('Calendar unavailable');
+ const meets=await response.json();
+ if(!Array.isArray(meets))throw Error('Invalid calendar');
+ const today=new Date(new Date().toLocaleDateString('en-US',{timeZone:'America/New_York'})+' 12:00:00');
+ today.setDate(today.getDate()-(today.getDay()+6)%7);
+ const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+ const fragment=document.createDocumentFragment();
+ days.forEach((day,i)=>{
+ const date=new Date(today);date.setDate(date.getDate()+i);
+ const key=[date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+ const entries=meets.filter(m=>m.date===key&&typeof m.name==='string');
+ const card=document.createElement('article');card.className='calendar-day'+(entries.length?' has-meets':'');
+ const heading=document.createElement('div');heading.className='calendar-date';heading.textContent=day+' '+(date.getMonth()+1)+'/'+date.getDate();card.append(heading);
+ (entries.length?entries:[{name:'No meets listed'}]).forEach(m=>{const el=document.createElement('div');el.className=entries.length?'calendar-meet':'calendar-empty';el.textContent=m.name;card.append(el);});
+ fragment.append(card);
+ });
+ grid.replaceChildren(fragment);
+ }catch(e){console.warn('MDP calendar:',e);}
+})();
+</script>
 </body>
 </html>
