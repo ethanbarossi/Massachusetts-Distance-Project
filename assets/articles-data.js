@@ -1,5 +1,13 @@
 window.MDP_ARTICLES = [
   {
+    "title": "2026–27 Merrimack Valley Conference Indoor Track Preview",
+    "deck": "MDP previews the Merrimack Valley Conference boys’ and girls’ indoor track season, preseason rankings and athletes to watch.",
+    "category": "Massachusetts Distance Project • Indoor Track 2026–27",
+    "href": "articles/MDP-2026-27-Merrimack-Valley-Conference-Indoor-Track-Preview.html",
+    "image": "https://massachusettsdistanceproject.com/assets/MDP-2026-27-Merrimack-Valley-Conference-Indoor-Track-Preview.jpg",
+    "alt": "2026–27 Merrimack Valley Conference Indoor Track Preview"
+  },
+  {
     "title": "2026–27 Girls' Indoor Track Preseason Power Rankings",
     "deck": "2026–27 Girls' Indoor Track Preseason Power Rankings",
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
