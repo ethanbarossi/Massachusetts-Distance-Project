@@ -1,5 +1,13 @@
 window.MDP_ARTICLES = [
   {
+    "title": "Girls Week 1 Winter Track Power Rankings",
+    "deck": "Girls Week 1 Winter Track Power Rankings",
+    "category": "Massachusetts Distance Project • Indoor Track 2026–27",
+    "href": "articles/girls-week-1-winter-track-power-rankings.html",
+    "image": "https://massachusettsdistanceproject.com/assets/girls-week-1-winter-track-power-rankings.png",
+    "alt": "Girls Week 1 Winter Track Power Rankings"
+  },
+  {
     "title": "Week In Review: December 7–13",
     "deck": "Week In Review: December 7–13",
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
