@@ -1,5 +1,13 @@
 window.MDP_ARTICLES = [
   {
+    "title": "Week In Review: December 7–13",
+    "deck": "Week In Review: December 7–13",
+    "category": "Massachusetts Distance Project • Indoor Track 2026–27",
+    "href": "articles/MDP-Week-In-Review-December-7-13-2026.html",
+    "image": "https://massachusettsdistanceproject.com/assets/MDP-Week-In-Review-December-7-13-2026.png",
+    "alt": "Week In Review: December 7–13"
+  },
+  {
     "title": "Boys Week 1 Winter Track Power Rankings",
     "deck": "Boys Week 1 Winter Track Power Rankings",
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
