@@ -5,7 +5,7 @@ window.MDP_ARTICLES = [
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
     "href": "articles/MDP-Week-In-Review-December-14-20-2026.html",
     "image": "https://massachusettsdistanceproject.com/assets/MDP-Week-In-Review-December-14-20-2026.png",
-    "alt": "Newton North’s Ryan Costello racing the two-mile at the Bay State Conference meet"
+    "alt": "Week In Review: December 14–20"
   },
   {
     "title": "Girls Week 1 Winter Track Power Rankings",
