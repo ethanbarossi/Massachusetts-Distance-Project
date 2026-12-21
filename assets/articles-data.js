@@ -1,5 +1,13 @@
 window.MDP_ARTICLES = [
   {
+    "title": "Boys Week 2 Winter Track Power Rankings",
+    "deck": "Boys Week 2 Winter Track Power Rankings",
+    "category": "Massachusetts Distance Project • Indoor Track 2026–27",
+    "href": "articles/boys-week-2-winter-track-power-rankings.html",
+    "image": "https://massachusettsdistanceproject.com/assets/boys-week-2-winter-track-power-rankings.jpg",
+    "alt": "Newton South boys’ track team"
+  },
+  {
     "title": "Week In Review: December 14–20",
     "deck": "Week In Review: December 14–20",
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
