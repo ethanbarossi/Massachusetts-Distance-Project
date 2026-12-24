@@ -5,7 +5,7 @@ window.MDP_ARTICLES = [
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
     "href": "articles/girls-week-2-winter-track-power-rankings.html",
     "image": "https://massachusettsdistanceproject.com/assets/girls-week-2-winter-track-power-rankings.png",
-    "alt": "Four Braintree girls’ track athletes posing together at the meet"
+    "alt": "Girls Week 2 Winter Track Power Rankings"
   },
   {
     "title": "Boys Week 2 Winter Track Power Rankings",
@@ -13,7 +13,7 @@ window.MDP_ARTICLES = [
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
     "href": "articles/boys-week-2-winter-track-power-rankings.html",
     "image": "https://massachusettsdistanceproject.com/assets/boys-week-2-winter-track-power-rankings.jpg",
-    "alt": "Newton South boys’ track team"
+    "alt": "Boys Week 2 Winter Track Power Rankings"
   },
   {
     "title": "Week In Review: December 14–20",
