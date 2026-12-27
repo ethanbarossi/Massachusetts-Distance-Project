@@ -5,7 +5,7 @@ window.MDP_ARTICLES = [
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
     "href": "articles/MDP-Week-In-Review-December-21-26-2026.html",
     "image": "https://massachusettsdistanceproject.com/assets/MDP-Week-In-Review-December-21-26-2026.png",
-    "alt": "North Andover boys’ 4x800m relay team"
+    "alt": "Week In Review: December 21–26"
   },
   {
     "title": "Girls Week 2 Winter Track Power Rankings",
