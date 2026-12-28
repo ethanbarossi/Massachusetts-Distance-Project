@@ -5,7 +5,7 @@ window.MDP_ARTICLES = [
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
     "href": "articles/MDP-Boston-Holiday-Challenge-Recap-2026.html",
     "image": "https://massachusettsdistanceproject.com/assets/MDP-Boston-Holiday-Challenge-Recap-2026.jpg",
-    "alt": "Brookline’s Liam Hartmann and Ibrahim Abdel-Dayem at the Boston Holiday Challenge"
+    "alt": "Boston Holiday Challenge Recap"
   },
   {
     "title": "Week In Review: December 21–26",
