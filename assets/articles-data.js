@@ -5,7 +5,7 @@ window.MDP_ARTICLES = [
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
     "href": "articles/boys-week-3-winter-track-power-rankings.html",
     "image": "https://massachusettsdistanceproject.com/assets/boys-week-3-winter-track-power-rankings.png",
-    "alt": "Runners competing in the boys two-mile at the Boston Holiday Challenge"
+    "alt": "Boys Week 3 Winter Track Power Rankings"
   },
   {
     "title": "Boston Holiday Challenge Recap",
