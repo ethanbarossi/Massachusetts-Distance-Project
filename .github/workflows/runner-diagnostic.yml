@@ -1,0 +1,15 @@
+name: Runner availability diagnostic
+on:
+  push:
+    branches:
+      - diagnostics/runner-2026-12-30
+permissions: {}
+jobs:
+  standard:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Standard runner available'
+  fallback:
+    runs-on: ubuntu-22.04
+    steps:
+      - run: echo 'Alternate runner available'
