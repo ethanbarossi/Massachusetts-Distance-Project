@@ -1,5 +1,13 @@
 window.MDP_ARTICLES = [
   {
+    "title": "Girls Week 3 Winter Track Power Rankings",
+    "deck": "Girls Week 3 Winter Track Power Rankings",
+    "category": "Massachusetts Distance Project • Indoor Track 2026–27",
+    "href": "articles/girls-week-3-winter-track-power-rankings.html",
+    "image": "https://massachusettsdistanceproject.com/assets/girls-week-3-winter-track-power-rankings.png",
+    "alt": "Runners competing in the girls championship mile at the Boston Holiday Challenge"
+  },
+  {
     "title": "Boys Week 3 Winter Track Power Rankings",
     "deck": "Boys Week 3 Winter Track Power Rankings",
     "category": "Massachusetts Distance Project • Indoor Track 2026–27",
